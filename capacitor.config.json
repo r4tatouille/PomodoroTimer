@@ -1,0 +1,5 @@
+{
+  "appId": "com.rheiya.app",
+  "appName": "Pomodoro-App",
+  "webDir": ".output/public"
+}
